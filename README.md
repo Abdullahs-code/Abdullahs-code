@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,15:1a1a2e,40:00F0FF,70:FF00E5,100:0D1117&height=220&section=header&text=Muhammad%20Abdullah%20Butt&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20Researcher&descAlignY=58&descSize=18" width="100%" alt="Muhammad Abdullah Butt banner"/>
 
 <a href="https://github.com/Abdullahs-code">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=00F0FF&center=true&vCenter=true&width=760&lines=Author+of+MAPF-Lite+%E2%80%94+Springer+Nature+(FLINS-ISKE+2026);Multimodal+Deepfake+Detection+%C2%B7+CLIP+%C2%B7+Whisper+%C2%B7+ViT;LLM+%2F+RAG+Systems+%C2%B7+Agentic+AI+Workflows;7%2B+live+production+products+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+FastAPI" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=00F0FF&center=true&vCenter=true&width=760&lines=Author+of+MAPF-Lite+%E2%80%94+Springer+Nature+(FLINS-ISKE+2026);Multimodal+Deepfake+Detection+%C2%B7+CLIP+%C2%B7+Whisper+%C2%B7+ViT;LLM+%2F+RAG+Systems+%C2%B7+Agentic+AI+Workflows;15%2B+live+products+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+FastAPI" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -31,7 +31,7 @@ const abdullah = {
   education: "BSc (Hons) Computer Science, GIFT University (CGPA 3.20/4.00)",
   published: "MAPF-Lite, Springer Nature proceedings, FLINS-ISKE 2026",
   focus: ["Multimodal deepfake detection", "LLM + RAG", "Agentic AI", "Edge AI"],
-  shipped: "7+ live production products",
+  shipped: "15+ live products",
   openTo: ["AI/ML engineering roles", "Research collaboration", "Technical roles in the EU/UK"]
 };
 ```
