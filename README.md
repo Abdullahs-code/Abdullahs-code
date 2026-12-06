@@ -20,7 +20,7 @@
 
 ---
 
-## `> about_me`
+## `> About_me`
 
 ```js
 const abdullah = {
@@ -38,7 +38,7 @@ const abdullah = {
 
 ---
 
-## `> research_and_publications`
+## `> Research_and_publications`
 
 | Paper | Venue | Links |
 |---|---|---|
@@ -53,7 +53,7 @@ const abdullah = {
 
 ---
 
-## `> tech_stack`
+## `> Tech_stack`
 
 <details open>
 <summary><b>Expand / collapse</b></summary>
@@ -119,7 +119,7 @@ CLIP · Whisper · Vision Transformers (ViT) · PEFT · Model Quantization · Ed
 
 ---
 
-## `> featured_projects`
+## `> Featured_projects`
 
 | Project | What it is | Stack | Link |
 |---|---|---|---|
@@ -134,7 +134,7 @@ CLIP · Whisper · Vision Transformers (ViT) · PEFT · Model Quantization · Ed
 
 ---
 
-## `> github_analytics`
+## `> Github_analytics`
 
 <div align="center">
 
@@ -149,7 +149,7 @@ CLIP · Whisper · Vision Transformers (ViT) · PEFT · Model Quantization · Ed
 
 ---
 
-## `> experience_log`
+## `> Experience_log`
 
 ```text
 2026-03 → present   Senior Full-Stack AI Engineer    Huzzle.com            London, UK (Remote)
@@ -168,7 +168,7 @@ CLIP · Whisper · Vision Transformers (ViT) · PEFT · Model Quantization · Ed
 
 ---
 
-## `> education`
+## `> Education`
 
 **BSc (Hons) Computer Science**, GIFT University, Gujranwala, Pakistan (Sep 2022 – Feb 2026)
 CGPA 3.20 / 4.00 · 134 credit hours · HEC-accredited 4-year degree
@@ -176,7 +176,7 @@ Thesis: *MAPF-Lite: Multimodal Deepfake Detection*, published in Springer Nature
 
 ---
 
-## `> certifications`
+## `> Certifications`
 
 | Certification | Issuer | Year |
 |---|---|---|
@@ -191,7 +191,7 @@ Thesis: *MAPF-Lite: Multimodal Deepfake Detection*, published in Springer Nature
 
 ---
 
-## `> current_focus`
+## `> Current_focus`
 
 ```yaml
 building:
