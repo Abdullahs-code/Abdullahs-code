@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,35:1A1A2E,65:00F0FF,100:FF00E5&height=230&section=header&text=Muhammad%20Abdullah%20Butt&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20Published%20Researcher&descAlignY=63&descSize=17" width="100%" alt="Muhammad Abdullah Butt banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:1A1A2E,65:00F0FF,100:FF00E5&height=230&section=header&text=Muhammad%20Abdullah%20Butt&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20Published%20Researcher&descAlignY=60&descSize=17" width="100%" alt="Muhammad Abdullah Butt banner" />
+
 
 <a href="https://muhammadabdullahbutt.me">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=720&height=42&lines=MAPF-Lite+Author+%E2%80%94+Springer+Nature+%28FLINS-ISKE+2026%29;Multimodal+Deepfake+Detection+%C2%B7+CLIP+%C2%B7+Whisper+%C2%B7+ViT;LLM+%2F+RAG+Systems+%26+Agentic+AI+Workflows;15%2B+Shipped+Products+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+FastAPI" alt="Typing SVG roles and highlights" />
