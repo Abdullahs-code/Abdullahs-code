@@ -1,27 +1,27 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,35:1a1a2e,65:00F0FF,100:FF00E5&height=240&section=header&text=Muhammad%20Abdullah%20Butt&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%2FML%20Engineer%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20Published%20Researcher&descAlignY=62&descSize=18" width="100%" alt="Muhammad Abdullah Butt banner"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,35:1A1A2E,65:00F0FF,100:FF00E5&height=230&section=header&text=Muhammad%20Abdullah%20Butt&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20Published%20Researcher&descAlignY=63&descSize=17" width="100%" alt="Muhammad Abdullah Butt banner" />
 
 <a href="https://muhammadabdullahbutt.me">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=00F0FF&center=true&vCenter=true&width=780&lines=Author+of+MAPF-Lite+%E2%80%94+Springer+Nature+(FLINS-ISKE+2026);Multimodal+Deepfake+Detection+%C2%B7+CLIP+%C2%B7+Whisper+%C2%B7+ViT;LLM+%2F+RAG+Systems+%C2%B7+Agentic+AI+Workflows;Building+AI+that+is+accurate%2C+explainable+and+efficient;15%2B+live+products+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+FastAPI" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=720&height=42&lines=MAPF-Lite+Author+%E2%80%94+Springer+Nature+%28FLINS-ISKE+2026%29;Multimodal+Deepfake+Detection+%C2%B7+CLIP+%C2%B7+Whisper+%C2%B7+ViT;LLM+%2F+RAG+Systems+%26+Agentic+AI+Workflows;15%2B+Shipped+Products+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+FastAPI" alt="Typing SVG roles and highlights" />
 </a>
 
-<br/>
+<br />
 
-![Open to work](https://img.shields.io/badge/OPEN_TO_WORK-AI%2FML_%26_Full_Stack_Roles-00F0FF?style=for-the-badge&labelColor=0D1117)
-![Location](https://img.shields.io/badge/BASED_IN-Gujranwala%2C_Pakistan-FF00E5?style=for-the-badge&labelColor=0D1117)
-![Remote](https://img.shields.io/badge/WORKING-Remote_%2F_Relocation-00F0FF?style=for-the-badge&labelColor=0D1117)
+<a href="https://github.com/Abdullahs-code?tab=repositories"><img src="https://img.shields.io/badge/OPEN_TO_WORK-AI%2FML_%26_Full_Stack-00F0FF?style=for-the-badge&labelColor=0D1117" alt="Open to work" /></a>
+<img src="https://img.shields.io/badge/LOCATION-Gujranwala%2C_Pakistan-FF00E5?style=for-the-badge&labelColor=0D1117" alt="Based in Gujranwala, Pakistan" />
+<img src="https://img.shields.io/badge/AVAILABILITY-Remote_%2F_EU_%26_UK_Relocation-00F0FF?style=for-the-badge&labelColor=0D1117" alt="Remote or EU/UK relocation" />
 
-<br/>
+<br />
 
-<a href="mailto:abdullahbutt3579@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=FF00E5" alt="Email"/></a>
-<a href="https://linkedin.com/in/muhammad-abdullahbutt"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn"/></a>
-<a href="https://github.com/Abdullahs-code"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FF00E5" alt="GitHub"/></a>
-<a href="https://muhammadabdullahbutt.me"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00F0FF" alt="Portfolio"/></a>
-<a href="https://orcid.org/0009-0004-9949-7009"><img src="https://img.shields.io/badge/ORCID-0009--0004--9949--7009-0D1117?style=for-the-badge&logo=orcid&logoColor=A6CE39" alt="ORCID"/></a>
-<a href="https://doi.org/10.1007/978-981-92-2487-6_28"><img src="https://img.shields.io/badge/Springer-MAPF--Lite-0D1117?style=for-the-badge&logo=springer&logoColor=FF00E5" alt="Springer paper"/></a>
+<a href="mailto:abdullahbutt3579@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=FF00E5" alt="Email" /></a>
+<a href="https://linkedin.com/in/muhammad-abdullahbutt"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" /></a>
+<a href="https://github.com/Abdullahs-code"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FF00E5" alt="GitHub" /></a>
+<a href="https://muhammadabdullahbutt.me"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00F0FF" alt="Portfolio" /></a>
+<a href="https://orcid.org/0009-0004-9949-7009"><img src="https://img.shields.io/badge/ORCID-0009--0004--9949--7009-0D1117?style=for-the-badge&logo=orcid&logoColor=A6CE39" alt="ORCID" /></a>
+<a href="https://doi.org/10.1007/978-981-92-2487-6_28"><img src="https://img.shields.io/badge/Springer-MAPF--Lite-0D1117?style=for-the-badge&logo=springer&logoColor=FF00E5" alt="Springer paper" /></a>
 
-<br/><br/>
+<br />
 
 <sub>
 <a href="#-hiring-snapshot">Snapshot</a> ·
@@ -36,6 +36,7 @@
 </sub>
 
 </div>
+
 
 > **Account note:** I previously used [@Abdullahs-git](https://github.com/Abdullahs-git). That account is still online and belongs to me, and I continue my work here on **@Abdullahs-code**.
 
